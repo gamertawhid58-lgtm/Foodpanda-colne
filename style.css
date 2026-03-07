@@ -25,9 +25,6 @@ align-items: center;
     width: 70%;
     height: auto;
 }
-.search-box{
-    margin-left: 20px;
-}
 .cl{
     background-color: palevioletred;
     text-decoration: none;
@@ -487,22 +484,31 @@ margin-bottom: 10px;
 }
 @media screen and (max-width:600px) {
     .panda-logo{
-    width: 100%;
+    width: 15vh;
     height: 100%;
+    margin-left: 7vh;
+    display: inline;
 }
 .cl{
     font-size: 1.5vh;
-    padding: 2.5px 4px;
-    margin-left: 1%;
+    padding: 10px 8px;
+}
+.search-box{
+    margin-right: 40px;
 }
 .text-for-video{
     width: 35%;
 }
 .text-for-video{
     left: 1%;
+    font-size: 2vh;
+    top: 17%;
+}
+.nav-buttons{
+    display: none;
 }
 .i-am-h1{
-    font-size: 3.5vh;
+    font-size: 3vh;
 }
 .third-sec-h1{
     font-size: 2.7vh;
@@ -518,6 +524,7 @@ margin-bottom: 10px;
 }
 .for-text-and-links-in-sec4{
     margin-left: 10%;
+    margin-top: 20px;
 }
 .sec4-h1{
     font-size: 3.5vh;
@@ -528,6 +535,12 @@ margin-bottom: 10px;
 }
 .sec4-img{
     width: 40%;
+}
+.delivery-boy{
+    height: auto;
+    width: 100%;
+    margin-left: 2px;
+    margin-top: 30px;
 }
 .sec-5-h1{
     font-size: 3.5vh;
@@ -568,10 +581,36 @@ margin-bottom: 10px;
     margin-left: 2%;
 }
 .link-master2{
-    margin-left: 6%;
+    margin-left: 4.5%;
+}
+.social-links{
+    margin-left: 10%;
 }
 .h1-last-time{
-    font-size: 3.5vh;
+    font-size: 3vh;
     text-align: center;
+    margin-right: 8vh;
+}
+.i-am-search-box{
+    border-radius: 25px;
+    padding: 6px 2px;
+}
+.fp-last-img{
+    height: auto;
+    width: 20%;
+    margin-top: 4%;
+}
+.Copyright-and-privacy-policy{
+    font-size: 2vh;
+}
+.i-am-boom-pics{
+    width: 5vh;
+}
+.fp-b{
+    width: 75%;
+    margin-right: 20px;
+}
+.sec-6-texts{
+    margin-left: 20px;
 }
 }
