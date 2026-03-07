@@ -492,6 +492,8 @@ margin-bottom: 10px;
 }
 .cl{
     font-size: 1.5vh;
+    margin-left: 2vh;
+    margin-right: 2vh;
     padding: 10px 8px;
 }
 .search-box{
@@ -594,7 +596,9 @@ margin-bottom: 10px;
 }
 .i-am-search-box{
     border-radius: 25px;
-    padding: 6px 2px;
+    padding: 6px 0.5px;
+    width: 95%;
+    height: auto;
 }
 .fp-last-img{
     height: auto;
@@ -603,6 +607,7 @@ margin-bottom: 10px;
 }
 .Copyright-and-privacy-policy{
     font-size: 2vh;
+    margin-top: 8vh;
 }
 .i-am-boom-pics{
     width: 5vh;
