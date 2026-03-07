@@ -29,10 +29,9 @@ align-items: center;
     background-color: palevioletred;
     text-decoration: none;
     color: white;
-    padding: 6px;
-    border-radius: 25px;
-    margin-left: 20px;
-    text-align: center;
+    padding: 8px;
+    border-radius: 30px;
+    margin-left: 10px;
 }
 #panda-video{
     width: 100%;
@@ -487,14 +486,14 @@ margin-bottom: 10px;
     .panda-logo{
     width: 15vh;
     height: 100%;
-    margin-left: 7vh;
+    margin-left: 5vh;
     display: inline;
 }
 .cl{
-    font-size: 1.5vh;
-    margin-left: 2vh;
-    margin-right: 2vh;
-    padding: 10px 8px;
+    font-size: 1.2vh;
+    margin-left: 1vh;
+    margin-right: 1vh;
+    padding: 10px 12px;
 }
 .search-box{
     margin-right: 40px;
@@ -595,10 +594,12 @@ margin-bottom: 10px;
     margin-right: 8vh;
 }
 .i-am-search-box{
-    border-radius: 25px;
+    border-radius: 10px;
     padding: 6px 0.5px;
-    width: 95%;
-    height: auto;
+    width: 150%;
+}
+.delete-me-form-phone{
+    display: none;
 }
 .fp-last-img{
     height: auto;
